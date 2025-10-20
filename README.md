@@ -1,16 +1,16 @@
-# API de Geração de QR Code
+# API de GeraÃ§Ã£o de QR Code
 
-Este projeto é uma API Flask para geração de QR Codes a partir de texto.
+Este projeto Ã© uma API Flask para geraÃ§Ã£o de QR Codes a partir de texto.
 
-## Pré-requisitos
+## PrÃ©-requisitos
 
 - Python 3.8 ou superior
 - Pip (gerenciador de pacotes Python)
 - Git (opcional, para clonar o projeto)
 
-## Instalação
+## InstalaÃ§Ã£o
 
-1. **Clone o repositório (caso ainda não tenha):**
+1. **Clone o repositÃ³rio (caso ainda nÃ£o tenha):**
    ```bash
    git clone https://github.com/seu-usuario/seu-repositorio.git
    cd qrcode
@@ -19,29 +19,17 @@ Este projeto é uma API Flask para geração de QR Codes a partir de texto.
    python -m venv .venv
    .venv\Scripts\activate
 
-4. **Execute a aplicação:**
+4. **Execute a aplicaÃ§Ã£o:**
    python -m app.main
 
-5. **Acesse a rota de geração de QR Code:**
+5. **Acesse a rota de geraÃ§Ã£o de QR Code:**
     Substitua SEU_TEXTO_AQUI pelo texto desejado.
     http://localhost:5000/texto/SEU_TEXTO_AQUI
 
-## Estrutura do Projeto
+## ObservaÃ§Ãµes
 
-qrcode/
-??? app/
-?   ??? __init__.py
-?   ??? main.py
-?   ??? views/
-?       ??? routes_view.py
-??? requirements.txt
-??? README.md
-??? .flaskenv
+- A rota `/texto/<parametro_url>` aceita tanto solicitaÃ§Ãµes GET quanto POST.
+- Se vocÃª preferir usar POST, envie um JSON com a chave `data` contendo o texto desejado.
 
-## Observações
-
-- A rota `/texto/<parametro_url>` aceita tanto solicitações GET quanto POST.
-- Se você preferir usar POST, envie um JSON com a chave `data` contendo o texto desejado.
-
-Certifique-se de que o ambiente virtual está ativado antes de instalar dependências ou rodar a aplicação.
-Para dúvidas ou problemas, abra uma issue no repositóri
+Certifique-se de que o ambiente virtual estÃ¡ ativado antes de instalar dependÃªncias ou rodar a aplicaÃ§Ã£o.
+Para dÃºvidas ou problemas, abra uma issue no repositÃ³ri
